@@ -416,13 +416,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  filter: drop-shadow(0 0 60px rgba(255, 179, 71, 0.35));
-  animation: pulseGlow 3s infinite;
+  filter: drop-shadow(0 0 36px rgba(0, 212, 255, 0.45));
 }
 
 .impact-disc img {
   width: 100%;
   height: 100%;
+  object-fit: contain;
   display: block;
 }
 
